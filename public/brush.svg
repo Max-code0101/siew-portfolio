@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 160" preserveAspectRatio="none">
+  <defs>
+    <filter id="bleed" x="-10%" y="-20%" width="120%" height="160%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".024 .11" numOctaves="4" result="fibre" />
+      <feDisplacementMap in="SourceGraphic" in2="fibre" scale="61" xChannelSelector="R" yChannelSelector="B" />
+    </filter>
+  </defs>
+  <g filter="url(#bleed)" fill="#121211">
+    <path d="M-30 26Q320 117 712 96T1470 29v180H-30Z"/>
+    <path d="M-30 6 Q260 86 612 98Q185 90 -30 34Z"/>
+    <path d="M690 91Q1000 84 1210 35Q1088 74 690 91M820 104Q1210 38 1470 11L1470 23Z"/>
+    <path d="M-30 48Q355 113 760 89T1470 50V140H-30Z" opacity=".67"/>
+    <path d="M-30 21Q355 105 710 84T1470 7V180H-30Z" opacity=".3"/>
+    <path d="M-30 8 Q320 100 680 70T1470 16V180H-30Z" opacity=".16"/>
+    <g stroke="#121211" stroke-width="3" opacity=".82" fill="none">
+      <path d="M240 53Q450 107 762 88M850 68Q1170 36 1450 9M-30 1Q200 54 510 83"/>
+    </g>
+  </g>
+</svg>

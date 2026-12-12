@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f4eb" />
+  <meta name="description" content="Siew Chun Feng is a software engineering student in Malaysia exploring AI, automation and creative web development. Explore his work and draw a flight of cranes." />
+  <meta property="og:title" content="Siew Chun Feng — Portfolio" />
+  <meta property="og:description" content="Software engineering, AI and creative coding in an interactive ink landscape." />
+  <meta property="og:image" content="/art/hero.webp" />
+  <title>Siew Chun Feng — Software Engineering Portfolio</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/art/hero.webp" as="image" fetchpriority="high" />
+  <link rel="stylesheet" href="/src/style.css" />
+  <script type="module" src="/src/main.ts"></script>
+</head>
+<body>
+  <svg aria-hidden="true" width="0" height="0" class="defs" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M3 12h18m-8-8 8 8-8 8" />
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24">
+        <path d="m5 5 14 14M19 5 5 19" />
+      </symbol>
+      <filter id="paper-tone" color-interpolation-filters="sRGB">
+        <feComponentTransfer>
+          <feFuncR type="linear" slope=".973"/>
+          <feFuncG type="linear" slope="1.027"/>
+          <feFuncB type="linear" slope="1.087"/>
+        </feComponentTransfer>
+      </filter>
+    </defs>
+  </svg>
+  <a href="#work" class="skip">Skip to selected work</a>
+  <header>
+    <a class="brand" href="#home" aria-label="Siew Chun Feng, home"><img src="/mark.svg" width="81" height="33" alt="" /></a>
+    <nav aria-label="Main" id="navigation">
+      <a href="#home" aria-current="location">Home</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#playground">Playground</a>
+      <a href="#contact">Contact <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </nav>
+    <div class="utilities">
+      <button id="sound" type="button" aria-pressed="false">
+        <svg viewBox="0 0 26 24" aria-hidden="true" width="26" height="24">
+          <path d="M1 10v4"/><path d="M5 6v12"/><path d="M9 3v18"/><path d="M13 8v8"/><path d="M17 5v14"/><path d="M21 8v8"/><path d="M25 11v2"/>
+        </svg>
+        <span>Sound off</span>
+      </button>
+      <button id="menu" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open menu"><i></i><i></i></button>
+    </div>
+  </header>
+  <main>
+    <section id="home" aria-label="Introduction">
+      <div class="stage" aria-hidden="true">
+        <div class="paintings">
+          <img class="painting current" src="/art/hero.webp" width="1774" height="887" fetchpriority="high" alt="" />
+          <img class="painting" src="/art/lake.webp" width="1774" height="887" fetchpriority="low" alt="" />
+          <img class="painting" src="/art/dragon.webp" width="1774" height="887" fetchpriority="low" alt="" />
+        </div>
+        <canvas id="wind"></canvas>
+      </div>
+      <div class="intro">
+        <h1><span>Siew<img class="seal" src="/seal.svg" alt="" width="38" height="75" /></span> <span>Chun Feng<span class="period">.</span></span></h1>
+        <p>Software engineering student based in Malaysia.<br/>Exploring AI, automation &amp; creative development.</p>
+      </div>
+      <div class="hero-foot">
+        <a class="scroll" aria-label="Scroll to explore selected work" href="#work"><span class="circle"><svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></span><span>Scroll to explore</span></a>
+        <div class="scenes" role="group" aria-label="Change landscape">
+          <span class="scene-readout" aria-hidden="true"><span id="current">01</span><i></i>03</span>
+          <span class="sr-only" id="description" aria-live="polite">Scene 1 of 3. A traveler in a red scarf looks out over misty mountains at sunrise.</span>
+          <button class="circle" id="previous" aria-label="Previous landscape"><svg class="icon left" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button class="circle" id="next" aria-label="Next landscape"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section id="work" class="inset dark" aria-labelledby="work-heading">
+      <div class="work-grid">
+        <h2 id="work-heading" class="reveal">Selected <em>work</em></h2>
+        <div class="art-frame reveal" aria-hidden="true">
+          <div class="art" data-art="0"></div><div class="art" data-art="1"></div>
+          <div class="art" data-art="2"></div><div class="art" data-art="3"></div>
+        </div>
+        <div class="works">
+          <button class="project" aria-haspopup="dialog">
+            <span class="index">01</span>
+            <span>Publishing studio<small>Professional &nbsp; / &nbsp; Web development</small></span>
+            <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+          <button class="project" aria-haspopup="dialog">
+            <span class="index">02</span>
+            <span>CRM permissions<small>Professional &nbsp; / &nbsp; Access control</small></span>
+            <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+          <button class="project" aria-haspopup="dialog">
+            <span class="index">03</span>
+            <span>GiveHub<small>Team &nbsp; / &nbsp; Donation Management System</small></span>
+            <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+          <button class="project" aria-haspopup="dialog">
+            <span class="index">04</span>
+            <span>Food Ordering System<small>Team &nbsp; / &nbsp; Restaurant management</small></span>
+            <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="inset" aria-labelledby="about-heading">
+      <div class="about-lead">
+        <h2 id="about-heading" class="label">About me</h2>
+        <p class="statement reveal">I want to automate repetitive work and leave more room for <em>human judgment.</em></p>
+      </div>
+      <div class="background">
+        <div class="bio">
+          <h3>Hi, I’m Chun Feng.</h3>
+          <p>I’m a software engineering student at TAR UMT in Malaysia. I speak Mandarin, English and Malay. When I build software, I look for the steps people repeat and the decisions they want to keep.</p>
+          <p>That’s what draws me to AI agents. I’m interested in how they can help me explore alternatives while I weigh the trade-offs and test the results.</p>
+        </div>
+        <div class="details">
+          <details name="journey" open>
+            <summary>From class to code</summary>
+            <p>I earned a Diploma in Information Technology with a CGPA of 3.91 out of 4.00. My degree at Tunku Abdul Rahman University of Management and Technology brings architecture, requirements and human–computer interaction into the picture.</p>
+          </details>
+          <details name="journey">
+            <summary>Industry experience</summary>
+            <p>During my internship at Millerealm Technologies in Petaling Jaya, I worked mainly on backend development. I updated REST APIs, wrote SQL queries and tested business workflows. I also worked on dashboards and reports with Metabase and Chart.js.</p>
+          </details>
+          <details name="journey">
+            <summary>Tools I work with</summary>
+            <p>I use TypeScript and JavaScript with React, Next.js, Vue and Nuxt on the web. For backend work I’ve used Node.js, Express and MySQL. I test with Postman and Playwright, and I’ve worked with Java, C# and Python through my studies.</p>
+          </details>
+          <details name="journey">
+            <summary>Currently exploring</summary>
+            <p>AI agents, workflow automation with n8n, and creative uses of code. I’m particularly interested in how a small human gesture can direct a much more complex system. Try that idea in the <a href="#playground">playground below</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="inset" id="playground" aria-labelledby="ink-heading">
+      <div class="experiment">
+        <div class="instructions">
+          <p class="label">Playground</p>
+          <h2 id="ink-heading">Ink in <em>flight</em></h2>
+          <p id="guide">Draw a line, then release it. The flock follows your brush.</p>
+          <p class="keyboard-guide">Or focus the paper and press Enter for a new path.</p>
+          <button id="clear" class="pill">
+            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M4 4v6h6M4.4 10a8 8 0 1 1 1.4 7"/></svg>
+            Clear ink
+          </button>
+        </div>
+        <div class="ink-paper">
+          <canvas id="ink" aria-label="Ink in flight drawing area. Press Enter or Space to create a flight path." aria-describedby="guide">Draw a flight path for a flock of cranes.</canvas>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact" aria-labelledby="contact-heading">
+    <div class="contact-content reveal">
+      <h2 id="contact-heading">Let’s <em>connect</em><span class="period">.</span></h2>
+      <p>Reach me on LinkedIn or explore my code on GitHub.</p>
+      <div class="links">
+        <a class="pill primary" href="https://www.linkedin.com/in/siew-chun-feng-6b8a15333" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="pill" href="https://github.com/Max-code0101" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="credits">
+      <span>© 2026 Siew Chun Feng</span>
+      <span class="time">Malaysia <time id="clock"></time></span>
+      <a href="#home">Back to top <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="project" aria-labelledby="project-title">
+    <div class="sheet">
+      <div class="sheet-bar"><span id="project-type"></span><button class="circle" id="dismiss" aria-label="Close project" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></div>
+      <div class="sheet-body">
+        <h2 id="project-title"></h2>
+        <p id="question"></p>
+        <p id="contribution"></p>
+        <div class="demo">
+          <p class="label">Interactive example</p>
+          <p id="sample"></p>
+          <div id="example"></div>
+        </div>
+        <p id="methods"></p>
+        <div class="project-actions">
+          <a id="repository" target="_blank" rel="noopener noreferrer" hidden>View on GitHub <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <button class="next-project">Next project <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

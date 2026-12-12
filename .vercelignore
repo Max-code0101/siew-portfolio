@@ -1,0 +1,4 @@
+.private/
+.review/
+tests/
+.env*
